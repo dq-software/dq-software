@@ -1,16 +1,13 @@
-## Hi there 👋
+### Hi there, I'm Do Quynh! 👋
 
-<!--
-**dq-software/dq-software** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an IT student based in Ho Chi Minh City, strongly focus on **Software Engineering**.
 
-Here are some ideas to get you started:
+🛠 **Tech Stack & Focus Areas:**
+* **Languages:** C++, Python
+* **Core Foundation:** Object-Oriented Programming (OOP), Data Structures (Linked Lists, Stacks, Queues), Graph Algorithms.
+* **Testing:** Automated testing with Google Test (GTest) to handle edge cases.
+* **Tools:** Git/GitHub, VS Code.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 **Currently exploring:** I'm bridging the gap between "student code" and scalable, secure "production code". 
+
+📫 **Reach out to me:** dq.software.dev@gmail.com
